@@ -1,0 +1,523 @@
+---
+title: "pj"
+format: html
+---
+
+```{r}
+library(tidyverse)
+library(janitor)
+library(caret)
+library(pROC)
+library(broom)
+library(car)
+library(glmnet)
+
+
+team_stats <- read_csv("nba_team_stats.csv") %>%
+  clean_names()
+
+series <- read_csv("playoff_series_results_1997_2025_completed.csv") %>%
+  clean_names()
+
+glimpse(team_stats)
+glimpse(series)
+```
+
+data
+```{r}
+team_stats <- team_stats %>%
+  mutate(
+    team_clean = str_trim(team_clean),
+    season_end = as.integer(season_end)
+  )
+
+# ------------------------------------------------------------
+# Fix historical team names before joining
+# ------------------------------------------------------------
+
+fix_team_name <- function(team_name) {
+  case_when(
+    team_name == "Charlotte Bobcats" ~ "Charlotte Hornets",
+    team_name == "New Jersey Nets" ~ "Brooklyn Nets",
+    team_name == "New Orleans Hornets" ~ "New Orleans Pelicans",
+    team_name == "Seattle SuperSonics" ~ "Oklahoma City Thunder",
+    team_name == "Washington Bullets" ~ "Washington Wizards",
+    TRUE ~ team_name
+  )
+}
+
+series <- series %>%
+  mutate(
+    team_a_join = fix_team_name(team_a),
+    team_b_join = fix_team_name(team_b),
+    winner_join = fix_team_name(winner),
+    team_a_won = if_else(winner == team_a, 1, 0)
+  )
+```
+
+join datasets
+```{r}
+stats_for_join <- team_stats %>%
+  select(
+    season_end,
+    team_clean,
+    rk,
+    fg_percent,
+    x3p_percent,
+    x2p_percent,
+    ft_percent,
+    orb,
+    drb,
+    trb,
+    ast,
+    stl,
+    blk,
+    tov,
+    pf,
+    pts
+  )
+
+series_model <- series %>%
+  left_join(
+    stats_for_join,
+    by = c("season_end", "team_a_join" = "team_clean")
+  ) %>%
+  rename_with(
+    ~ paste0(.x, "_a"),
+    c(
+      rk, fg_percent, x3p_percent, x2p_percent, ft_percent,
+      orb, drb, trb, ast, stl, blk, tov, pf, pts
+    )
+  ) %>%
+  left_join(
+    stats_for_join,
+    by = c("season_end", "team_b_join" = "team_clean")
+  ) %>%
+  rename_with(
+    ~ paste0(.x, "_b"),
+    c(
+      rk, fg_percent, x3p_percent, x2p_percent, ft_percent,
+      orb, drb, trb, ast, stl, blk, tov, pf, pts
+    )
+  )
+```
+
+```{r}
+series_model <- series_model %>%
+  mutate(
+    seed_diff = seed_b - seed_a,
+    # Positive seed_diff means Team A has the better seed.
+    # Example: Team A seed 1, Team B seed 8 -> 8 - 1 = 7
+
+    fg_percent_diff = fg_percent_a - fg_percent_b,
+    x3p_percent_diff = x3p_percent_a - x3p_percent_b,
+    x2p_percent_diff = x2p_percent_a - x2p_percent_b,
+    ft_percent_diff = ft_percent_a - ft_percent_b,
+
+    orb_diff = orb_a - orb_b,
+    drb_diff = drb_a - drb_b,
+    trb_diff = trb_a - trb_b,
+    ast_diff = ast_a - ast_b,
+    stl_diff = stl_a - stl_b,
+    blk_diff = blk_a - blk_b,
+    tov_diff = tov_a - tov_b,
+    pf_diff = pf_a - pf_b,
+    pts_diff = pts_a - pts_b
+  )
+
+model_data <- series_model %>%
+  select(
+    season_end,
+    round,
+    team_a,
+    team_b,
+    winner,
+    team_a_won,
+    seed_diff,
+    fg_percent_diff,
+    x3p_percent_diff,
+    x2p_percent_diff,
+    ft_percent_diff,
+    orb_diff,
+    drb_diff,
+    trb_diff,
+    ast_diff,
+    stl_diff,
+    blk_diff,
+    tov_diff,
+    pf_diff,
+    pts_diff
+  ) %>%
+  drop_na()
+```
+
+Use points and seed as baseline predictors
+```{r}
+model_data <- model_data %>%
+  mutate(
+    better_seed_predicts_a = if_else(seed_diff > 0, 1, 0),
+    higher_pts_predicts_a = if_else(pts_diff > 0, 1, 0),
+    higher_fg_predicts_a = if_else(fg_percent_diff > 0, 1, 0)
+  )
+
+baseline_summary <- tibble(
+  rule = c(
+    "Better seed wins",
+    "Higher points per game wins",
+    "Higher field goal percentage wins"
+  ),
+  accuracy = c(
+    mean(model_data$better_seed_predicts_a == model_data$team_a_won),
+    mean(model_data$higher_pts_predicts_a == model_data$team_a_won),
+    mean(model_data$higher_fg_predicts_a == model_data$team_a_won)
+  )
+)
+
+baseline_summary
+
+```
+
+correlation
+```{r}
+correlations <- model_data %>%
+  select(
+    team_a_won,
+    seed_diff,
+    fg_percent_diff,
+    x3p_percent_diff,
+    x2p_percent_diff,
+    ft_percent_diff,
+    orb_diff,
+    drb_diff,
+    trb_diff,
+    ast_diff,
+    stl_diff,
+    blk_diff,
+    tov_diff,
+    pf_diff,
+    pts_diff
+  ) %>%
+  summarise(
+    across(
+      -team_a_won,
+      ~ cor(.x, team_a_won, use = "complete.obs")
+    )
+  ) %>%
+  pivot_longer(
+    cols = everything(),
+    names_to = "predictor",
+    values_to = "correlation_with_winning"
+  ) %>%
+  arrange(desc(abs(correlation_with_winning)))
+
+correlations
+```
+
+train test split
+```{r}
+train_data <- model_data %>%
+  filter(season_end <= 2018)
+
+test_data <- model_data %>%
+  filter(season_end > 2018)
+
+nrow(train_data)
+nrow(test_data)
+```
+
+models
+```{r}
+model_seed <- glm(
+  team_a_won ~ seed_diff,
+  data = train_data,
+  family = binomial
+)
+```
+
+```{r}
+model_stats <- glm(
+  team_a_won ~ fg_percent_diff +
+    x3p_percent_diff +
+    drb_diff +
+    tov_diff +
+    blk_diff,
+  data = train_data,
+  family = binomial
+)
+```
+
+```{r}
+model_seed_stats <- glm(
+  team_a_won ~ seed_diff +
+    fg_percent_diff +
+    x3p_percent_diff +
+    drb_diff +
+    tov_diff +
+    blk_diff,
+  data = train_data,
+  family = binomial
+)
+```
+
+model evaluation
+```{r}
+evaluate_model <- function(model, test_data, model_name) {
+  prob <- predict(model, newdata = test_data, type = "response")
+  pred <- if_else(prob >= 0.5, 1, 0)
+
+  roc_obj <- roc(test_data$team_a_won, prob, quiet = TRUE)
+
+  tibble(
+    model = model_name,
+    accuracy = mean(pred == test_data$team_a_won),
+    auc = as.numeric(auc(roc_obj)),
+    log_loss = -mean(
+      test_data$team_a_won * log(pmax(prob, 1e-15)) +
+        (1 - test_data$team_a_won) * log(pmax(1 - prob, 1e-15))
+    )
+  )
+}
+
+test_baselines <- test_data %>%
+  mutate(
+    pred_better_seed = if_else(seed_diff > 0, 1, 0),
+    pred_higher_pts = if_else(pts_diff > 0, 1, 0),
+    pred_higher_fg = if_else(fg_percent_diff > 0, 1, 0)
+  )
+
+baseline_test_results <- tibble(
+  model = c(
+    "Better seed rule",
+    "Higher PPG rule",
+    "Higher FG% rule"
+  ),
+  accuracy = c(
+    mean(test_baselines$pred_better_seed == test_baselines$team_a_won),
+    mean(test_baselines$pred_higher_pts == test_baselines$team_a_won),
+    mean(test_baselines$pred_higher_fg == test_baselines$team_a_won)
+  ),
+  auc = NA_real_,
+  log_loss = NA_real_
+)
+
+logistic_results <- bind_rows(
+  evaluate_model(model_seed, test_data, "Seed only logistic"),
+  evaluate_model(model_stats, test_data, "Stats only logistic"),
+  evaluate_model(model_seed_stats, test_data, "Seed + stats logistic")
+)
+
+results_table <- bind_rows(
+  baseline_test_results,
+  logistic_results
+)
+
+results_table
+```
+
+Interpretation
+```{r}
+odds_ratios <- tidy(model_seed_stats) %>%
+  filter(term != "(Intercept)") %>%
+  mutate(
+    odds_ratio = exp(estimate)
+  ) %>%
+  arrange(desc(abs(estimate)))
+
+odds_ratios
+
+ggplot(odds_ratios, aes(x = reorder(term, odds_ratio), y = odds_ratio)) +
+  geom_col() +
+  coord_flip() +
+  geom_hline(yintercept = 1, linetype = "dashed") +
+  labs(
+    title = "Odds Ratios for Seed + Stats Logistic Model",
+    x = "Predictor",
+    y = "Odds Ratio"
+  )
+```
+
+multicollinearity
+```{r}
+vif(model_seed_stats)
+```
+
+influence diagonostics
+```{r}
+influence_table <- augment(model_seed_stats) %>%
+  mutate(
+    cooks_distance = cooks.distance(model_seed_stats)
+  ) %>%
+  arrange(desc(cooks_distance))
+
+head(influence_table, 10)
+
+plot(
+  cooks.distance(model_seed_stats),
+  type = "h",
+  main = "Cook's Distance for Seed + Stats Logistic Model",
+  ylab = "Cook's Distance"
+)
+```
+
+ridge regression
+```{r}
+predictor_vars <- c(
+  "seed_diff",
+  "fg_percent_diff",
+  "x3p_percent_diff",
+  "x2p_percent_diff",
+  "ft_percent_diff",
+  "orb_diff",
+  "drb_diff",
+  "trb_diff",
+  "ast_diff",
+  "stl_diff",
+  "blk_diff",
+  "tov_diff",
+  "pf_diff",
+  "pts_diff"
+)
+
+x_train <- train_data %>%
+  select(all_of(predictor_vars)) %>%
+  as.matrix()
+
+y_train <- train_data$team_a_won
+
+x_test <- test_data %>%
+  select(all_of(predictor_vars)) %>%
+  as.matrix()
+
+y_test <- test_data$team_a_won
+```
+
+```{r}
+set.seed(123)
+
+ridge_model <- cv.glmnet(
+  x = x_train,
+  y = y_train,
+  family = "binomial",
+  alpha = 0,
+  standardize = TRUE
+)
+
+plot(ridge_model)
+```
+
+```{r}
+ridge_prob <- predict(
+  ridge_model,
+  newx = x_test,
+  s = "lambda.min",
+  type = "response"
+)
+
+ridge_pred <- if_else(as.numeric(ridge_prob) >= 0.5, 1, 0)
+
+ridge_results <- tibble(
+  model = "Ridge logistic regression",
+  accuracy = mean(ridge_pred == y_test),
+  auc = as.numeric(auc(roc(y_test, as.numeric(ridge_prob), quiet = TRUE))),
+  log_loss = -mean(
+    y_test * log(pmax(as.numeric(ridge_prob), 1e-15)) +
+      (1 - y_test) * log(pmax(1 - as.numeric(ridge_prob), 1e-15))
+  )
+)
+
+ridge_results
+
+results_table <- bind_rows(
+  results_table,
+  ridge_results
+)
+
+results_table
+```
+
+PCA
+```{r}
+stat_vars <- c(
+  "fg_percent_diff",
+  "x3p_percent_diff",
+  "x2p_percent_diff",
+  "ft_percent_diff",
+  "orb_diff",
+  "drb_diff",
+  "trb_diff",
+  "ast_diff",
+  "stl_diff",
+  "blk_diff",
+  "tov_diff",
+  "pf_diff",
+  "pts_diff"
+)
+
+pca_train <- prcomp(
+  train_data %>% select(all_of(stat_vars)),
+  center = TRUE,
+  scale. = TRUE
+)
+
+summary(pca_train)
+```
+
+```{r}
+plot(
+  pca_train,
+  type = "l",
+  main = "Scree Plot of Regular-Season Stat Difference Components"
+)
+```
+
+```{r}
+train_pca_scores <- as.data.frame(pca_train$x)
+
+test_pca_scores <- predict(
+  pca_train,
+  newdata = test_data %>% select(all_of(stat_vars))
+) %>%
+  as.data.frame()
+
+train_pca_model_data <- train_data %>%
+  select(team_a_won, seed_diff) %>%
+  bind_cols(train_pca_scores %>% select(PC1, PC2, PC3))
+
+test_pca_model_data <- test_data %>%
+  select(team_a_won, seed_diff) %>%
+  bind_cols(test_pca_scores %>% select(PC1, PC2, PC3))
+
+model_pca <- glm(
+  team_a_won ~ seed_diff + PC1 + PC2 + PC3,
+  data = train_pca_model_data,
+  family = binomial
+)
+
+pca_prob <- predict(
+  model_pca,
+  newdata = test_pca_model_data,
+  type = "response"
+)
+
+pca_pred <- if_else(pca_prob >= 0.5, 1, 0)
+
+pca_results <- tibble(
+  model = "Seed + PCA logistic",
+  accuracy = mean(pca_pred == test_pca_model_data$team_a_won),
+  auc = as.numeric(auc(roc(test_pca_model_data$team_a_won, pca_prob, quiet = TRUE))),
+  log_loss = -mean(
+    test_pca_model_data$team_a_won * log(pmax(pca_prob, 1e-15)) +
+      (1 - test_pca_model_data$team_a_won) * log(pmax(1 - pca_prob, 1e-15))
+  )
+)
+
+pca_results
+
+results_table <- bind_rows(
+  results_table,
+  pca_results
+)
+
+results_table[4:8,]
+```
+

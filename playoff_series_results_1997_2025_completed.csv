@@ -1,0 +1,436 @@
+season_end,round,conference,team_a,team_b,seed_a,seed_b,winner,series_win_a
+1997,R1,East,Chicago Bulls,Washington Bullets,1.0,8.0,Chicago Bulls,3.0
+1997,R1,East,Atlanta Hawks,Detroit Pistons,4.0,5.0,Atlanta Hawks,3.0
+1997,R1,East,New York Knicks,Charlotte Hornets,3.0,6.0,New York Knicks,3.0
+1997,R1,East,Miami Heat,Orlando Magic,2.0,7.0,Miami Heat,3.0
+1997,R1,West,Utah Jazz,Los Angeles Clippers,1.0,8.0,Utah Jazz,3.0
+1997,R1,West,Los Angeles Lakers,Portland Trail Blazers,4.0,5.0,Los Angeles Lakers,3.0
+1997,R1,West,Houston Rockets,Minnesota Timberwolves,3.0,6.0,Houston Rockets,3.0
+1997,R1,West,Seattle SuperSonics,Phoenix Suns,2.0,7.0,Seattle SuperSonics,3.0
+1997,CSF,East,Chicago Bulls,Atlanta Hawks,1.0,4.0,Chicago Bulls,4.0
+1997,CSF,East,Miami Heat,New York Knicks,2.0,3.0,Miami Heat,4.0
+1997,CSF,West,Utah Jazz,Los Angeles Lakers,1.0,4.0,Utah Jazz,4.0
+1997,CSF,West,Houston Rockets,Seattle SuperSonics,3.0,2.0,Houston Rockets,4.0
+1997,CF,East,Chicago Bulls,Miami Heat,1.0,2.0,Chicago Bulls,4.0
+1997,CF,West,Utah Jazz,Houston Rockets,1.0,3.0,Utah Jazz,4.0
+1997,Finals,NBA,Chicago Bulls,Utah Jazz,1.0,1.0,Chicago Bulls,4.0
+1998,R1,East,Chicago Bulls,New Jersey Nets,1.0,8.0,Chicago Bulls,3.0
+1998,R1,East,Charlotte Hornets,Atlanta Hawks,4.0,5.0,Charlotte Hornets,3.0
+1998,R1,East,Indiana Pacers,Cleveland Cavaliers,3.0,6.0,Indiana Pacers,3.0
+1998,R1,East,Miami Heat,New York Knicks,2.0,7.0,New York Knicks,2.0
+1998,R1,West,Utah Jazz,Houston Rockets,1.0,8.0,Utah Jazz,3.0
+1998,R1,West,Phoenix Suns,San Antonio Spurs,4.0,5.0,San Antonio Spurs,3.0
+1998,R1,West,Los Angeles Lakers,Portland Trail Blazers,3.0,6.0,Los Angeles Lakers,3.0
+1998,R1,West,Seattle SuperSonics,Minnesota Timberwolves,2.0,7.0,Seattle SuperSonics,3.0
+1998,CSF,East,Chicago Bulls,Charlotte Hornets,1.0,4.0,Chicago Bulls,4.0
+1998,CSF,East,Indiana Pacers,New York Knicks,3.0,7.0,Indiana Pacers,4.0
+1998,CSF,West,Utah Jazz,San Antonio Spurs,1.0,5.0,Utah Jazz,4.0
+1998,CSF,West,Los Angeles Lakers,Seattle SuperSonics,3.0,2.0,Los Angeles Lakers,4.0
+1998,CF,East,Chicago Bulls,Indiana Pacers,1.0,3.0,Chicago Bulls,4.0
+1998,CF,West,Utah Jazz,Los Angeles Lakers,1.0,3.0,Utah Jazz,4.0
+1998,Finals,NBA,Chicago Bulls,Utah Jazz,1.0,1.0,Chicago Bulls,4.0
+1999,R1,East,Miami Heat,New York Knicks,1.0,8.0,New York Knicks,2.0
+1999,R1,East,Atlanta Hawks,Detroit Pistons,4.0,5.0,Atlanta Hawks,3.0
+1999,R1,East,Orlando Magic,Philadelphia 76ers,3.0,6.0,Philadelphia 76ers,1.0
+1999,R1,East,Indiana Pacers,Milwaukee Bucks,2.0,7.0,Indiana Pacers,3.0
+1999,R1,West,San Antonio Spurs,Minnesota Timberwolves,1.0,8.0,San Antonio Spurs,3.0
+1999,R1,West,Houston Rockets,Los Angeles Lakers,4.0,5.0,Los Angeles Lakers,1.0
+1999,R1,West,Portland Trail Blazers,Phoenix Suns,3.0,6.0,Portland Trail Blazers,3.0
+1999,R1,West,Utah Jazz,Sacramento Kings,2.0,7.0,Utah Jazz,3.0
+1999,CSF,East,New York Knicks,Atlanta Hawks,8.0,4.0,New York Knicks,4.0
+1999,CSF,East,Indiana Pacers,Philadelphia 76ers,2.0,6.0,Indiana Pacers,4.0
+1999,CSF,West,San Antonio Spurs,Los Angeles Lakers,1.0,5.0,San Antonio Spurs,4.0
+1999,CSF,West,Portland Trail Blazers,Utah Jazz,3.0,2.0,Portland Trail Blazers,4.0
+1999,CF,East,New York Knicks,Indiana Pacers,8.0,2.0,New York Knicks,4.0
+1999,CF,West,San Antonio Spurs,Portland Trail Blazers,1.0,3.0,San Antonio Spurs,4.0
+1999,Finals,NBA,San Antonio Spurs,New York Knicks,1.0,8.0,San Antonio Spurs,4.0
+2000,R1,East,Indiana Pacers,Milwaukee Bucks,1.0,8.0,Indiana Pacers,3.0
+2000,R1,East,Charlotte Hornets,Philadelphia 76ers,4.0,5.0,Philadelphia 76ers,1.0
+2000,R1,East,New York Knicks,Toronto Raptors,3.0,6.0,New York Knicks,3.0
+2000,R1,East,Miami Heat,Detroit Pistons,2.0,7.0,Miami Heat,3.0
+2000,R1,West,Los Angeles Lakers,Sacramento Kings,1.0,8.0,Los Angeles Lakers,3.0
+2000,R1,West,San Antonio Spurs,Phoenix Suns,4.0,5.0,Phoenix Suns,1.0
+2000,R1,West,Portland Trail Blazers,Minnesota Timberwolves,3.0,6.0,Portland Trail Blazers,3.0
+2000,R1,West,Utah Jazz,Seattle SuperSonics,2.0,7.0,Utah Jazz,3.0
+2000,CSF,East,Indiana Pacers,Philadelphia 76ers,1.0,5.0,Indiana Pacers,4.0
+2000,CSF,East,Miami Heat,New York Knicks,2.0,3.0,New York Knicks,3.0
+2000,CSF,West,Los Angeles Lakers,Phoenix Suns,1.0,5.0,Los Angeles Lakers,4.0
+2000,CSF,West,Utah Jazz,Portland Trail Blazers,2.0,3.0,Portland Trail Blazers,1.0
+2000,CF,East,Indiana Pacers,New York Knicks,1.0,3.0,Indiana Pacers,4.0
+2000,CF,West,Los Angeles Lakers,Portland Trail Blazers,1.0,3.0,Los Angeles Lakers,4.0
+2000,Finals,NBA,Los Angeles Lakers,Indiana Pacers,1.0,1.0,Los Angeles Lakers,4.0
+2001,R1,East,Philadelphia 76ers,Indiana Pacers,1.0,8.0,Philadelphia 76ers,3.0
+2001,R1,East,Milwaukee Bucks,Orlando Magic,2.0,7.0,Milwaukee Bucks,3.0
+2001,R1,East,Miami Heat,Charlotte Hornets,3.0,6.0,Charlotte Hornets,0.0
+2001,R1,East,New York Knicks,Toronto Raptors,4.0,5.0,Toronto Raptors,2.0
+2001,R1,West,San Antonio Spurs,Minnesota Timberwolves,1.0,8.0,San Antonio Spurs,3.0
+2001,R1,West,Los Angeles Lakers,Portland Trail Blazers,2.0,7.0,Los Angeles Lakers,3.0
+2001,R1,West,Sacramento Kings,Phoenix Suns,3.0,6.0,Sacramento Kings,3.0
+2001,R1,West,Utah Jazz,Dallas Mavericks,4.0,5.0,Dallas Mavericks,2.0
+2001,CSF,East,Philadelphia 76ers,Toronto Raptors,1.0,5.0,Philadelphia 76ers,4.0
+2001,CSF,East,Milwaukee Bucks,Charlotte Hornets,2.0,6.0,Milwaukee Bucks,4.0
+2001,CSF,West,San Antonio Spurs,Dallas Mavericks,1.0,5.0,San Antonio Spurs,4.0
+2001,CSF,West,Los Angeles Lakers,Sacramento Kings,2.0,3.0,Los Angeles Lakers,4.0
+2001,CF,East,Philadelphia 76ers,Milwaukee Bucks,1.0,2.0,Philadelphia 76ers,4.0
+2001,CF,West,San Antonio Spurs,Los Angeles Lakers,1.0,2.0,Los Angeles Lakers,0.0
+2001,Finals,NBA,Los Angeles Lakers,Philadelphia 76ers,2.0,1.0,Los Angeles Lakers,4.0
+2002,R1,East,New Jersey Nets,Indiana Pacers,1.0,8.0,New Jersey Nets,3.0
+2002,R1,East,Detroit Pistons,Toronto Raptors,2.0,7.0,Detroit Pistons,3.0
+2002,R1,East,Boston Celtics,Philadelphia 76ers,3.0,6.0,Boston Celtics,3.0
+2002,R1,East,Charlotte Hornets,Orlando Magic,4.0,5.0,Charlotte Hornets,3.0
+2002,R1,West,Sacramento Kings,Utah Jazz,1.0,8.0,Sacramento Kings,3.0
+2002,R1,West,San Antonio Spurs,Seattle SuperSonics,2.0,7.0,San Antonio Spurs,3.0
+2002,R1,West,Los Angeles Lakers,Portland Trail Blazers,3.0,6.0,Los Angeles Lakers,3.0
+2002,R1,West,Dallas Mavericks,Minnesota Timberwolves,4.0,5.0,Dallas Mavericks,3.0
+2002,CSF,East,New Jersey Nets,Charlotte Hornets,1.0,4.0,New Jersey Nets,4.0
+2002,CSF,East,Detroit Pistons,Boston Celtics,2.0,3.0,Boston Celtics,2.0
+2002,CSF,West,Sacramento Kings,Dallas Mavericks,1.0,4.0,Sacramento Kings,4.0
+2002,CSF,West,San Antonio Spurs,Los Angeles Lakers,2.0,3.0,Los Angeles Lakers,1.0
+2002,CF,East,New Jersey Nets,Boston Celtics,1.0,3.0,New Jersey Nets,4.0
+2002,CF,West,Sacramento Kings,Los Angeles Lakers,1.0,3.0,Los Angeles Lakers,3.0
+2002,Finals,NBA,Los Angeles Lakers,New Jersey Nets,3.0,1.0,Los Angeles Lakers,4.0
+2003,R1,East,Detroit Pistons,Orlando Magic,1.0,8.0,Detroit Pistons,4.0
+2003,R1,East,New Jersey Nets,Milwaukee Bucks,2.0,7.0,New Jersey Nets,4.0
+2003,R1,East,Boston Celtics,Indiana Pacers,3.0,6.0,Boston Celtics,4.0
+2003,R1,East,Philadelphia 76ers,New Orleans Hornets,4.0,5.0,Philadelphia 76ers,4.0
+2003,R1,West,San Antonio Spurs,Phoenix Suns,1.0,8.0,San Antonio Spurs,4.0
+2003,R1,West,Sacramento Kings,Utah Jazz,2.0,7.0,Sacramento Kings,4.0
+2003,R1,West,Dallas Mavericks,Portland Trail Blazers,3.0,6.0,Dallas Mavericks,4.0
+2003,R1,West,Minnesota Timberwolves,Los Angeles Lakers,4.0,5.0,Los Angeles Lakers,2.0
+2003,CSF,East,Detroit Pistons,Philadelphia 76ers,1.0,4.0,Detroit Pistons,4.0
+2003,CSF,East,New Jersey Nets,Boston Celtics,2.0,3.0,New Jersey Nets,4.0
+2003,CSF,West,San Antonio Spurs,Los Angeles Lakers,1.0,5.0,San Antonio Spurs,4.0
+2003,CSF,West,Sacramento Kings,Dallas Mavericks,2.0,3.0,Dallas Mavericks,3.0
+2003,CF,East,Detroit Pistons,New Jersey Nets,1.0,2.0,New Jersey Nets,0.0
+2003,CF,West,San Antonio Spurs,Dallas Mavericks,1.0,3.0,San Antonio Spurs,4.0
+2003,Finals,NBA,San Antonio Spurs,New Jersey Nets,1.0,2.0,San Antonio Spurs,4.0
+2004,R1,East,Indiana Pacers,Boston Celtics,1.0,8.0,Indiana Pacers,4.0
+2004,R1,East,New Jersey Nets,New York Knicks,2.0,7.0,New Jersey Nets,4.0
+2004,R1,East,Detroit Pistons,Milwaukee Bucks,3.0,6.0,Detroit Pistons,4.0
+2004,R1,East,Miami Heat,New Orleans Hornets,4.0,5.0,Miami Heat,4.0
+2004,R1,West,Minnesota Timberwolves,Denver Nuggets,1.0,8.0,Minnesota Timberwolves,4.0
+2004,R1,West,Los Angeles Lakers,Houston Rockets,2.0,7.0,Los Angeles Lakers,4.0
+2004,R1,West,San Antonio Spurs,Memphis Grizzlies,3.0,6.0,San Antonio Spurs,4.0
+2004,R1,West,Sacramento Kings,Dallas Mavericks,4.0,5.0,Sacramento Kings,4.0
+2004,CSF,East,Indiana Pacers,Miami Heat,1.0,4.0,Indiana Pacers,4.0
+2004,CSF,East,New Jersey Nets,Detroit Pistons,2.0,3.0,Detroit Pistons,3.0
+2004,CSF,West,Minnesota Timberwolves,Sacramento Kings,1.0,4.0,Minnesota Timberwolves,4.0
+2004,CSF,West,Los Angeles Lakers,San Antonio Spurs,2.0,3.0,Los Angeles Lakers,4.0
+2004,CF,East,Indiana Pacers,Detroit Pistons,1.0,3.0,Detroit Pistons,2.0
+2004,CF,West,Minnesota Timberwolves,Los Angeles Lakers,1.0,2.0,Los Angeles Lakers,2.0
+2004,Finals,NBA,Los Angeles Lakers,Detroit Pistons,2.0,3.0,Detroit Pistons,1.0
+2005,R1,East,Miami Heat,New Jersey Nets,1.0,8.0,Miami Heat,4.0
+2005,R1,East,Detroit Pistons,Philadelphia 76ers,2.0,7.0,Detroit Pistons,4.0
+2005,R1,East,Boston Celtics,Indiana Pacers,3.0,6.0,Indiana Pacers,3.0
+2005,R1,East,Chicago Bulls,Washington Wizards,4.0,5.0,Washington Wizards,2.0
+2005,R1,West,San Antonio Spurs,Denver Nuggets,1.0,8.0,San Antonio Spurs,4.0
+2005,R1,West,Phoenix Suns,Memphis Grizzlies,2.0,7.0,Phoenix Suns,4.0
+2005,R1,West,Seattle SuperSonics,Sacramento Kings,3.0,6.0,Seattle SuperSonics,4.0
+2005,R1,West,Dallas Mavericks,Houston Rockets,4.0,5.0,Dallas Mavericks,4.0
+2005,CSF,East,Miami Heat,Washington Wizards,1.0,5.0,Miami Heat,4.0
+2005,CSF,East,Detroit Pistons,Indiana Pacers,2.0,6.0,Detroit Pistons,4.0
+2005,CSF,West,San Antonio Spurs,Seattle SuperSonics,1.0,3.0,San Antonio Spurs,4.0
+2005,CSF,West,Phoenix Suns,Dallas Mavericks,2.0,4.0,Phoenix Suns,4.0
+2005,CF,East,Miami Heat,Detroit Pistons,1.0,2.0,Miami Heat,4.0
+2005,CF,West,San Antonio Spurs,Phoenix Suns,1.0,2.0,San Antonio Spurs,4.0
+2005,Finals,NBA,San Antonio Spurs,Detroit Pistons,1.0,2.0,San Antonio Spurs,4.0
+2006,R1,East,Detroit Pistons,Milwaukee Bucks,1.0,8.0,Detroit Pistons,4.0
+2006,R1,East,Miami Heat,Chicago Bulls,2.0,7.0,Miami Heat,4.0
+2006,R1,East,New Jersey Nets,Indiana Pacers,3.0,6.0,New Jersey Nets,4.0
+2006,R1,East,Cleveland Cavaliers,Washington Wizards,4.0,5.0,Cleveland Cavaliers,4.0
+2006,R1,West,San Antonio Spurs,Sacramento Kings,1.0,8.0,San Antonio Spurs,4.0
+2006,R1,West,Phoenix Suns,Los Angeles Lakers,2.0,7.0,Phoenix Suns,4.0
+2006,R1,West,Denver Nuggets,Los Angeles Clippers,3.0,6.0,Los Angeles Clippers,1.0
+2006,R1,West,Dallas Mavericks,Memphis Grizzlies,4.0,5.0,Dallas Mavericks,4.0
+2006,CSF,East,Detroit Pistons,Cleveland Cavaliers,1.0,4.0,Detroit Pistons,4.0
+2006,CSF,East,Miami Heat,New Jersey Nets,2.0,3.0,Miami Heat,4.0
+2006,CSF,West,San Antonio Spurs,Dallas Mavericks,1.0,4.0,Dallas Mavericks,3.0
+2006,CSF,West,Phoenix Suns,Los Angeles Clippers,2.0,6.0,Phoenix Suns,4.0
+2006,CF,East,Detroit Pistons,Miami Heat,1.0,2.0,Miami Heat,2.0
+2006,CF,West,Phoenix Suns,Dallas Mavericks,2.0,4.0,Dallas Mavericks,2.0
+2006,Finals,NBA,Dallas Mavericks,Miami Heat,4.0,2.0,Miami Heat,2.0
+2007,R1,East,Detroit Pistons,Orlando Magic,1.0,8.0,Detroit Pistons,4.0
+2007,R1,East,Cleveland Cavaliers,Washington Wizards,2.0,7.0,Cleveland Cavaliers,4.0
+2007,R1,East,Toronto Raptors,New Jersey Nets,3.0,6.0,New Jersey Nets,2.0
+2007,R1,East,Miami Heat,Chicago Bulls,4.0,5.0,Chicago Bulls,0.0
+2007,R1,West,Dallas Mavericks,Golden State Warriors,1.0,8.0,Golden State Warriors,2.0
+2007,R1,West,Phoenix Suns,Los Angeles Lakers,2.0,7.0,Phoenix Suns,4.0
+2007,R1,West,San Antonio Spurs,Denver Nuggets,3.0,6.0,San Antonio Spurs,4.0
+2007,R1,West,Utah Jazz,Houston Rockets,4.0,5.0,Utah Jazz,4.0
+2007,CSF,East,Detroit Pistons,Chicago Bulls,1.0,5.0,Detroit Pistons,4.0
+2007,CSF,East,Cleveland Cavaliers,New Jersey Nets,2.0,6.0,Cleveland Cavaliers,4.0
+2007,CSF,West,Phoenix Suns,San Antonio Spurs,2.0,3.0,San Antonio Spurs,2.0
+2007,CSF,West,Golden State Warriors,Utah Jazz,8.0,4.0,Utah Jazz,1.0
+2007,CF,East,Detroit Pistons,Cleveland Cavaliers,1.0,2.0,Cleveland Cavaliers,2.0
+2007,CF,West,San Antonio Spurs,Utah Jazz,3.0,4.0,San Antonio Spurs,4.0
+2007,Finals,NBA,San Antonio Spurs,Cleveland Cavaliers,3.0,2.0,San Antonio Spurs,4.0
+2008,R1,East,Boston Celtics,Atlanta Hawks,1.0,8.0,Boston Celtics,4.0
+2008,R1,East,Detroit Pistons,Philadelphia 76ers,2.0,7.0,Detroit Pistons,4.0
+2008,R1,East,Orlando Magic,Toronto Raptors,3.0,6.0,Orlando Magic,4.0
+2008,R1,East,Cleveland Cavaliers,Washington Wizards,4.0,5.0,Cleveland Cavaliers,4.0
+2008,R1,West,Los Angeles Lakers,Denver Nuggets,1.0,8.0,Los Angeles Lakers,4.0
+2008,R1,West,New Orleans Hornets,Dallas Mavericks,2.0,7.0,New Orleans Hornets,4.0
+2008,R1,West,San Antonio Spurs,Phoenix Suns,3.0,6.0,San Antonio Spurs,4.0
+2008,R1,West,Utah Jazz,Houston Rockets,4.0,5.0,Utah Jazz,4.0
+2008,CSF,East,Boston Celtics,Cleveland Cavaliers,1.0,4.0,Boston Celtics,4.0
+2008,CSF,East,Detroit Pistons,Orlando Magic,2.0,3.0,Detroit Pistons,4.0
+2008,CSF,West,Los Angeles Lakers,Utah Jazz,1.0,4.0,Los Angeles Lakers,4.0
+2008,CSF,West,New Orleans Hornets,San Antonio Spurs,2.0,3.0,San Antonio Spurs,3.0
+2008,CF,East,Boston Celtics,Detroit Pistons,1.0,2.0,Boston Celtics,4.0
+2008,CF,West,Los Angeles Lakers,San Antonio Spurs,1.0,3.0,Los Angeles Lakers,4.0
+2008,Finals,NBA,Boston Celtics,Los Angeles Lakers,1.0,1.0,Boston Celtics,4.0
+2009,R1,East,Cleveland Cavaliers,Detroit Pistons,1.0,8.0,Cleveland Cavaliers,4.0
+2009,R1,East,Boston Celtics,Chicago Bulls,2.0,7.0,Boston Celtics,4.0
+2009,R1,East,Orlando Magic,Philadelphia 76ers,3.0,6.0,Orlando Magic,4.0
+2009,R1,East,Atlanta Hawks,Miami Heat,4.0,5.0,Atlanta Hawks,4.0
+2009,R1,West,Los Angeles Lakers,Utah Jazz,1.0,8.0,Los Angeles Lakers,4.0
+2009,R1,West,Denver Nuggets,New Orleans Hornets,2.0,7.0,Denver Nuggets,4.0
+2009,R1,West,San Antonio Spurs,Dallas Mavericks,3.0,6.0,San Antonio Spurs,4.0
+2009,R1,West,Portland Trail Blazers,Houston Rockets,4.0,5.0,Houston Rockets,2.0
+2009,CSF,East,Cleveland Cavaliers,Atlanta Hawks,1.0,4.0,Cleveland Cavaliers,4.0
+2009,CSF,East,Boston Celtics,Orlando Magic,2.0,3.0,Orlando Magic,3.0
+2009,CSF,West,Los Angeles Lakers,Houston Rockets,1.0,5.0,Los Angeles Lakers,4.0
+2009,CSF,West,Denver Nuggets,San Antonio Spurs,2.0,3.0,Denver Nuggets,4.0
+2009,CF,East,Cleveland Cavaliers,Orlando Magic,1.0,3.0,Orlando Magic,2.0
+2009,CF,West,Los Angeles Lakers,Denver Nuggets,1.0,2.0,Los Angeles Lakers,4.0
+2009,Finals,NBA,Los Angeles Lakers,Orlando Magic,1.0,3.0,Los Angeles Lakers,4.0
+2010,R1,East,Cleveland Cavaliers,Chicago Bulls,1.0,8.0,Cleveland Cavaliers,4.0
+2010,R1,East,Orlando Magic,Charlotte Bobcats,2.0,7.0,Orlando Magic,4.0
+2010,R1,East,Atlanta Hawks,Milwaukee Bucks,3.0,6.0,Atlanta Hawks,4.0
+2010,R1,East,Boston Celtics,Miami Heat,4.0,5.0,Boston Celtics,4.0
+2010,R1,West,Los Angeles Lakers,Oklahoma City Thunder,1.0,8.0,Los Angeles Lakers,4.0
+2010,R1,West,Dallas Mavericks,San Antonio Spurs,2.0,7.0,San Antonio Spurs,2.0
+2010,R1,West,Phoenix Suns,Portland Trail Blazers,3.0,6.0,Phoenix Suns,4.0
+2010,R1,West,Denver Nuggets,Utah Jazz,4.0,5.0,Utah Jazz,2.0
+2010,CSF,East,Cleveland Cavaliers,Boston Celtics,1.0,4.0,Boston Celtics,2.0
+2010,CSF,East,Orlando Magic,Atlanta Hawks,2.0,3.0,Orlando Magic,4.0
+2010,CSF,West,Los Angeles Lakers,Utah Jazz,1.0,5.0,Los Angeles Lakers,4.0
+2010,CSF,West,San Antonio Spurs,Phoenix Suns,7.0,3.0,Phoenix Suns,0.0
+2010,CF,East,Orlando Magic,Boston Celtics,2.0,4.0,Boston Celtics,2.0
+2010,CF,West,Los Angeles Lakers,Phoenix Suns,1.0,3.0,Los Angeles Lakers,4.0
+2010,Finals,NBA,Los Angeles Lakers,Boston Celtics,1.0,4.0,Los Angeles Lakers,4.0
+2011,R1,East,Chicago Bulls,Indiana Pacers,1.0,8.0,Chicago Bulls,4.0
+2011,R1,East,Miami Heat,Philadelphia 76ers,2.0,7.0,Miami Heat,4.0
+2011,R1,East,Boston Celtics,New York Knicks,3.0,6.0,Boston Celtics,4.0
+2011,R1,East,Orlando Magic,Atlanta Hawks,4.0,5.0,Atlanta Hawks,2.0
+2011,R1,West,San Antonio Spurs,Memphis Grizzlies,1.0,8.0,Memphis Grizzlies,2.0
+2011,R1,West,Los Angeles Lakers,New Orleans Hornets,2.0,7.0,Los Angeles Lakers,4.0
+2011,R1,West,Dallas Mavericks,Portland Trail Blazers,3.0,6.0,Dallas Mavericks,4.0
+2011,R1,West,Oklahoma City Thunder,Denver Nuggets,4.0,5.0,Oklahoma City Thunder,4.0
+2011,CSF,East,Chicago Bulls,Atlanta Hawks,1.0,5.0,Chicago Bulls,4.0
+2011,CSF,East,Miami Heat,Boston Celtics,2.0,3.0,Miami Heat,4.0
+2011,CSF,West,Los Angeles Lakers,Dallas Mavericks,2.0,3.0,Dallas Mavericks,0.0
+2011,CSF,West,Memphis Grizzlies,Oklahoma City Thunder,8.0,4.0,Oklahoma City Thunder,3.0
+2011,CF,East,Chicago Bulls,Miami Heat,1.0,2.0,Miami Heat,1.0
+2011,CF,West,Dallas Mavericks,Oklahoma City Thunder,3.0,4.0,Dallas Mavericks,4.0
+2011,Finals,NBA,Miami Heat,Dallas Mavericks,2.0,3.0,Dallas Mavericks,2.0
+2012,R1,East,Chicago Bulls,Philadelphia 76ers,1.0,8.0,Philadelphia 76ers,2.0
+2012,R1,East,Miami Heat,New York Knicks,2.0,7.0,Miami Heat,4.0
+2012,R1,East,Indiana Pacers,Orlando Magic,3.0,6.0,Indiana Pacers,4.0
+2012,R1,East,Boston Celtics,Atlanta Hawks,4.0,5.0,Boston Celtics,4.0
+2012,R1,West,San Antonio Spurs,Utah Jazz,1.0,8.0,San Antonio Spurs,4.0
+2012,R1,West,Oklahoma City Thunder,Dallas Mavericks,2.0,7.0,Oklahoma City Thunder,4.0
+2012,R1,West,Los Angeles Lakers,Denver Nuggets,3.0,6.0,Los Angeles Lakers,4.0
+2012,R1,West,Memphis Grizzlies,Los Angeles Clippers,4.0,5.0,Los Angeles Clippers,3.0
+2012,CSF,East,Miami Heat,Indiana Pacers,2.0,3.0,Miami Heat,4.0
+2012,CSF,East,Boston Celtics,Philadelphia 76ers,4.0,8.0,Boston Celtics,4.0
+2012,CSF,West,San Antonio Spurs,Los Angeles Clippers,1.0,5.0,San Antonio Spurs,4.0
+2012,CSF,West,Oklahoma City Thunder,Los Angeles Lakers,2.0,3.0,Oklahoma City Thunder,4.0
+2012,CF,East,Miami Heat,Boston Celtics,2.0,4.0,Miami Heat,4.0
+2012,CF,West,San Antonio Spurs,Oklahoma City Thunder,1.0,2.0,Oklahoma City Thunder,2.0
+2012,Finals,NBA,Oklahoma City Thunder,Miami Heat,2.0,2.0,Miami Heat,1.0
+2013,R1,East,Miami Heat,Milwaukee Bucks,1.0,8.0,Miami Heat,4.0
+2013,R1,East,New York Knicks,Boston Celtics,2.0,7.0,New York Knicks,4.0
+2013,R1,East,Indiana Pacers,Atlanta Hawks,3.0,6.0,Indiana Pacers,4.0
+2013,R1,East,Brooklyn Nets,Chicago Bulls,4.0,5.0,Chicago Bulls,3.0
+2013,R1,West,Oklahoma City Thunder,Houston Rockets,1.0,8.0,Oklahoma City Thunder,4.0
+2013,R1,West,San Antonio Spurs,Los Angeles Lakers,2.0,7.0,San Antonio Spurs,4.0
+2013,R1,West,Denver Nuggets,Golden State Warriors,3.0,6.0,Golden State Warriors,2.0
+2013,R1,West,Los Angeles Clippers,Memphis Grizzlies,4.0,5.0,Memphis Grizzlies,2.0
+2013,CSF,East,Miami Heat,Chicago Bulls,1.0,5.0,Miami Heat,4.0
+2013,CSF,East,New York Knicks,Indiana Pacers,2.0,3.0,Indiana Pacers,2.0
+2013,CSF,West,Oklahoma City Thunder,Memphis Grizzlies,1.0,5.0,Memphis Grizzlies,1.0
+2013,CSF,West,San Antonio Spurs,Golden State Warriors,2.0,6.0,San Antonio Spurs,4.0
+2013,CF,East,Miami Heat,Indiana Pacers,1.0,3.0,Miami Heat,4.0
+2013,CF,West,San Antonio Spurs,Memphis Grizzlies,2.0,5.0,San Antonio Spurs,4.0
+2013,Finals,NBA,Miami Heat,San Antonio Spurs,1.0,2.0,Miami Heat,4.0
+2014,R1,East,Indiana Pacers,Atlanta Hawks,1.0,8.0,Indiana Pacers,4.0
+2014,R1,East,Miami Heat,Charlotte Bobcats,2.0,7.0,Miami Heat,4.0
+2014,R1,East,Toronto Raptors,Brooklyn Nets,3.0,6.0,Brooklyn Nets,3.0
+2014,R1,East,Chicago Bulls,Washington Wizards,4.0,5.0,Washington Wizards,1.0
+2014,R1,West,San Antonio Spurs,Dallas Mavericks,1.0,8.0,San Antonio Spurs,4.0
+2014,R1,West,Oklahoma City Thunder,Memphis Grizzlies,2.0,7.0,Oklahoma City Thunder,4.0
+2014,R1,West,Los Angeles Clippers,Golden State Warriors,3.0,6.0,Los Angeles Clippers,4.0
+2014,R1,West,Houston Rockets,Portland Trail Blazers,4.0,5.0,Portland Trail Blazers,2.0
+2014,CSF,East,Indiana Pacers,Washington Wizards,1.0,5.0,Indiana Pacers,4.0
+2014,CSF,East,Miami Heat,Brooklyn Nets,2.0,6.0,Miami Heat,4.0
+2014,CSF,West,San Antonio Spurs,Portland Trail Blazers,1.0,5.0,San Antonio Spurs,4.0
+2014,CSF,West,Oklahoma City Thunder,Los Angeles Clippers,2.0,3.0,Oklahoma City Thunder,4.0
+2014,CF,East,Indiana Pacers,Miami Heat,1.0,2.0,Miami Heat,2.0
+2014,CF,West,San Antonio Spurs,Oklahoma City Thunder,1.0,2.0,San Antonio Spurs,4.0
+2014,Finals,NBA,San Antonio Spurs,Miami Heat,1.0,2.0,San Antonio Spurs,4.0
+2015,R1,East,Atlanta Hawks,Brooklyn Nets,1.0,8.0,Atlanta Hawks,4.0
+2015,R1,East,Cleveland Cavaliers,Boston Celtics,2.0,7.0,Cleveland Cavaliers,4.0
+2015,R1,East,Chicago Bulls,Milwaukee Bucks,3.0,6.0,Chicago Bulls,4.0
+2015,R1,East,Toronto Raptors,Washington Wizards,4.0,5.0,Washington Wizards,0.0
+2015,R1,West,Golden State Warriors,New Orleans Pelicans,1.0,8.0,Golden State Warriors,4.0
+2015,R1,West,Houston Rockets,Dallas Mavericks,2.0,7.0,Houston Rockets,4.0
+2015,R1,West,Los Angeles Clippers,San Antonio Spurs,3.0,6.0,Los Angeles Clippers,4.0
+2015,R1,West,Portland Trail Blazers,Memphis Grizzlies,4.0,5.0,Memphis Grizzlies,1.0
+2015,CSF,East,Atlanta Hawks,Washington Wizards,1.0,5.0,Atlanta Hawks,4.0
+2015,CSF,East,Cleveland Cavaliers,Chicago Bulls,2.0,3.0,Cleveland Cavaliers,4.0
+2015,CSF,West,Golden State Warriors,Memphis Grizzlies,1.0,5.0,Golden State Warriors,4.0
+2015,CSF,West,Houston Rockets,Los Angeles Clippers,2.0,3.0,Houston Rockets,4.0
+2015,CF,East,Atlanta Hawks,Cleveland Cavaliers,1.0,2.0,Cleveland Cavaliers,0.0
+2015,CF,West,Golden State Warriors,Houston Rockets,1.0,2.0,Golden State Warriors,4.0
+2015,Finals,NBA,Golden State Warriors,Cleveland Cavaliers,1.0,2.0,Golden State Warriors,4.0
+2016,R1,East,Cleveland Cavaliers,Detroit Pistons,1.0,8.0,Cleveland Cavaliers,4.0
+2016,R1,East,Toronto Raptors,Indiana Pacers,2.0,7.0,Toronto Raptors,4.0
+2016,R1,East,Miami Heat,Charlotte Hornets,3.0,6.0,Miami Heat,4.0
+2016,R1,East,Atlanta Hawks,Boston Celtics,4.0,5.0,Atlanta Hawks,4.0
+2016,R1,West,Golden State Warriors,Houston Rockets,1.0,8.0,Golden State Warriors,4.0
+2016,R1,West,San Antonio Spurs,Memphis Grizzlies,2.0,7.0,San Antonio Spurs,4.0
+2016,R1,West,Oklahoma City Thunder,Dallas Mavericks,3.0,6.0,Oklahoma City Thunder,4.0
+2016,R1,West,Los Angeles Clippers,Portland Trail Blazers,4.0,5.0,Portland Trail Blazers,2.0
+2016,CSF,East,Cleveland Cavaliers,Atlanta Hawks,1.0,4.0,Cleveland Cavaliers,4.0
+2016,CSF,East,Toronto Raptors,Miami Heat,2.0,3.0,Toronto Raptors,4.0
+2016,CSF,West,Golden State Warriors,Portland Trail Blazers,1.0,5.0,Golden State Warriors,4.0
+2016,CSF,West,San Antonio Spurs,Oklahoma City Thunder,2.0,3.0,Oklahoma City Thunder,2.0
+2016,CF,East,Cleveland Cavaliers,Toronto Raptors,1.0,2.0,Cleveland Cavaliers,4.0
+2016,CF,West,Golden State Warriors,Oklahoma City Thunder,1.0,3.0,Golden State Warriors,4.0
+2016,Finals,NBA,Golden State Warriors,Cleveland Cavaliers,1.0,1.0,Cleveland Cavaliers,3.0
+2017,R1,East,Boston Celtics,Chicago Bulls,1.0,8.0,Boston Celtics,4.0
+2017,R1,East,Cleveland Cavaliers,Indiana Pacers,2.0,7.0,Cleveland Cavaliers,4.0
+2017,R1,East,Toronto Raptors,Milwaukee Bucks,3.0,6.0,Toronto Raptors,4.0
+2017,R1,East,Washington Wizards,Atlanta Hawks,4.0,5.0,Washington Wizards,4.0
+2017,R1,West,Golden State Warriors,Portland Trail Blazers,1.0,8.0,Golden State Warriors,4.0
+2017,R1,West,San Antonio Spurs,Memphis Grizzlies,2.0,7.0,San Antonio Spurs,4.0
+2017,R1,West,Houston Rockets,Oklahoma City Thunder,3.0,6.0,Houston Rockets,4.0
+2017,R1,West,Los Angeles Clippers,Utah Jazz,4.0,5.0,Utah Jazz,3.0
+2017,CSF,East,Boston Celtics,Washington Wizards,1.0,4.0,Boston Celtics,4.0
+2017,CSF,East,Cleveland Cavaliers,Toronto Raptors,2.0,3.0,Cleveland Cavaliers,4.0
+2017,CSF,West,Golden State Warriors,Utah Jazz,1.0,5.0,Golden State Warriors,4.0
+2017,CSF,West,San Antonio Spurs,Houston Rockets,2.0,3.0,San Antonio Spurs,4.0
+2017,CF,East,Boston Celtics,Cleveland Cavaliers,1.0,2.0,Cleveland Cavaliers,1.0
+2017,CF,West,Golden State Warriors,San Antonio Spurs,1.0,2.0,Golden State Warriors,4.0
+2017,Finals,NBA,Golden State Warriors,Cleveland Cavaliers,1.0,2.0,Golden State Warriors,4.0
+2018,R1,East,Toronto Raptors,Washington Wizards,1.0,8.0,Toronto Raptors,4.0
+2018,R1,East,Boston Celtics,Milwaukee Bucks,2.0,7.0,Boston Celtics,4.0
+2018,R1,East,Philadelphia 76ers,Miami Heat,3.0,6.0,Philadelphia 76ers,4.0
+2018,R1,East,Cleveland Cavaliers,Indiana Pacers,4.0,5.0,Cleveland Cavaliers,4.0
+2018,R1,West,Houston Rockets,Minnesota Timberwolves,1.0,8.0,Houston Rockets,4.0
+2018,R1,West,Golden State Warriors,San Antonio Spurs,2.0,7.0,Golden State Warriors,4.0
+2018,R1,West,Portland Trail Blazers,New Orleans Pelicans,3.0,6.0,New Orleans Pelicans,0.0
+2018,R1,West,Oklahoma City Thunder,Utah Jazz,4.0,5.0,Utah Jazz,2.0
+2018,CSF,East,Toronto Raptors,Cleveland Cavaliers,1.0,4.0,Cleveland Cavaliers,0.0
+2018,CSF,East,Boston Celtics,Philadelphia 76ers,2.0,3.0,Boston Celtics,4.0
+2018,CSF,West,Houston Rockets,Utah Jazz,1.0,5.0,Houston Rockets,4.0
+2018,CSF,West,Golden State Warriors,New Orleans Pelicans,2.0,6.0,Golden State Warriors,4.0
+2018,CF,East,Boston Celtics,Cleveland Cavaliers,2.0,4.0,Cleveland Cavaliers,3.0
+2018,CF,West,Houston Rockets,Golden State Warriors,1.0,2.0,Golden State Warriors,3.0
+2018,Finals,NBA,Golden State Warriors,Cleveland Cavaliers,2.0,4.0,Golden State Warriors,4.0
+2019,R1,East,Milwaukee Bucks,Detroit Pistons,1.0,8.0,Milwaukee Bucks,4.0
+2019,R1,East,Toronto Raptors,Orlando Magic,2.0,7.0,Toronto Raptors,4.0
+2019,R1,East,Philadelphia 76ers,Brooklyn Nets,3.0,6.0,Philadelphia 76ers,4.0
+2019,R1,East,Boston Celtics,Indiana Pacers,4.0,5.0,Boston Celtics,4.0
+2019,R1,West,Golden State Warriors,Los Angeles Clippers,1.0,8.0,Golden State Warriors,4.0
+2019,R1,West,Denver Nuggets,San Antonio Spurs,2.0,7.0,Denver Nuggets,4.0
+2019,R1,West,Portland Trail Blazers,Oklahoma City Thunder,3.0,6.0,Portland Trail Blazers,4.0
+2019,R1,West,Houston Rockets,Utah Jazz,4.0,5.0,Houston Rockets,4.0
+2019,CSF,East,Milwaukee Bucks,Boston Celtics,1.0,4.0,Milwaukee Bucks,4.0
+2019,CSF,East,Toronto Raptors,Philadelphia 76ers,2.0,3.0,Toronto Raptors,4.0
+2019,CSF,West,Golden State Warriors,Houston Rockets,1.0,4.0,Golden State Warriors,4.0
+2019,CSF,West,Denver Nuggets,Portland Trail Blazers,2.0,3.0,Portland Trail Blazers,3.0
+2019,CF,East,Milwaukee Bucks,Toronto Raptors,1.0,2.0,Toronto Raptors,2.0
+2019,CF,West,Golden State Warriors,Portland Trail Blazers,1.0,3.0,Golden State Warriors,4.0
+2019,Finals,NBA,Golden State Warriors,Toronto Raptors,1.0,2.0,Toronto Raptors,2.0
+2020,R1,East,Milwaukee Bucks,Orlando Magic,1.0,8.0,Milwaukee Bucks,4.0
+2020,R1,East,Toronto Raptors,Brooklyn Nets,2.0,7.0,Toronto Raptors,4.0
+2020,R1,East,Boston Celtics,Philadelphia 76ers,3.0,6.0,Boston Celtics,4.0
+2020,R1,East,Indiana Pacers,Miami Heat,4.0,5.0,Miami Heat,0.0
+2020,R1,West,Los Angeles Lakers,Portland Trail Blazers,1.0,8.0,Los Angeles Lakers,4.0
+2020,R1,West,Los Angeles Clippers,Dallas Mavericks,2.0,7.0,Los Angeles Clippers,4.0
+2020,R1,West,Denver Nuggets,Utah Jazz,3.0,6.0,Denver Nuggets,4.0
+2020,R1,West,Houston Rockets,Oklahoma City Thunder,4.0,5.0,Houston Rockets,4.0
+2020,CSF,East,Milwaukee Bucks,Miami Heat,1.0,5.0,Miami Heat,1.0
+2020,CSF,East,Toronto Raptors,Boston Celtics,2.0,3.0,Boston Celtics,3.0
+2020,CSF,West,Los Angeles Lakers,Houston Rockets,1.0,4.0,Los Angeles Lakers,4.0
+2020,CSF,West,Los Angeles Clippers,Denver Nuggets,2.0,3.0,Denver Nuggets,3.0
+2020,CF,East,Boston Celtics,Miami Heat,3.0,5.0,Miami Heat,2.0
+2020,CF,West,Los Angeles Lakers,Denver Nuggets,1.0,3.0,Los Angeles Lakers,4.0
+2020,Finals,NBA,Los Angeles Lakers,Miami Heat,1.0,5.0,Los Angeles Lakers,4.0
+2021,R1,East,Philadelphia 76ers,Washington Wizards,1.0,8.0,Philadelphia 76ers,4.0
+2021,R1,East,Brooklyn Nets,Boston Celtics,2.0,7.0,Brooklyn Nets,4.0
+2021,R1,East,Milwaukee Bucks,Miami Heat,3.0,6.0,Milwaukee Bucks,4.0
+2021,R1,East,New York Knicks,Atlanta Hawks,4.0,5.0,Atlanta Hawks,1.0
+2021,R1,West,Utah Jazz,Memphis Grizzlies,1.0,8.0,Utah Jazz,4.0
+2021,R1,West,Phoenix Suns,Los Angeles Lakers,2.0,7.0,Phoenix Suns,4.0
+2021,R1,West,Denver Nuggets,Portland Trail Blazers,3.0,6.0,Denver Nuggets,4.0
+2021,R1,West,Los Angeles Clippers,Dallas Mavericks,4.0,5.0,Los Angeles Clippers,4.0
+2021,CSF,East,Philadelphia 76ers,Atlanta Hawks,1.0,5.0,Atlanta Hawks,3.0
+2021,CSF,East,Brooklyn Nets,Milwaukee Bucks,2.0,3.0,Milwaukee Bucks,3.0
+2021,CSF,West,Utah Jazz,Los Angeles Clippers,1.0,4.0,Los Angeles Clippers,2.0
+2021,CSF,West,Phoenix Suns,Denver Nuggets,2.0,3.0,Phoenix Suns,4.0
+2021,CF,East,Milwaukee Bucks,Atlanta Hawks,3.0,5.0,Milwaukee Bucks,4.0
+2021,CF,West,Phoenix Suns,Los Angeles Clippers,2.0,4.0,Phoenix Suns,4.0
+2021,Finals,NBA,Phoenix Suns,Milwaukee Bucks,2.0,3.0,Milwaukee Bucks,2.0
+2022,R1,East,Miami Heat,Atlanta Hawks,1.0,8.0,Miami Heat,4.0
+2022,R1,East,Boston Celtics,Brooklyn Nets,2.0,7.0,Boston Celtics,4.0
+2022,R1,East,Milwaukee Bucks,Chicago Bulls,3.0,6.0,Milwaukee Bucks,4.0
+2022,R1,East,Philadelphia 76ers,Toronto Raptors,4.0,5.0,Philadelphia 76ers,4.0
+2022,R1,West,Phoenix Suns,New Orleans Pelicans,1.0,8.0,Phoenix Suns,4.0
+2022,R1,West,Memphis Grizzlies,Minnesota Timberwolves,2.0,7.0,Memphis Grizzlies,4.0
+2022,R1,West,Golden State Warriors,Denver Nuggets,3.0,6.0,Golden State Warriors,4.0
+2022,R1,West,Dallas Mavericks,Utah Jazz,4.0,5.0,Dallas Mavericks,4.0
+2022,CSF,East,Miami Heat,Philadelphia 76ers,1.0,4.0,Miami Heat,4.0
+2022,CSF,East,Boston Celtics,Milwaukee Bucks,2.0,3.0,Boston Celtics,4.0
+2022,CSF,West,Phoenix Suns,Dallas Mavericks,1.0,4.0,Dallas Mavericks,3.0
+2022,CSF,West,Memphis Grizzlies,Golden State Warriors,2.0,3.0,Golden State Warriors,2.0
+2022,CF,East,Miami Heat,Boston Celtics,1.0,2.0,Boston Celtics,3.0
+2022,CF,West,Golden State Warriors,Dallas Mavericks,3.0,4.0,Golden State Warriors,4.0
+2022,Finals,NBA,Golden State Warriors,Boston Celtics,3.0,2.0,Golden State Warriors,4.0
+2023,R1,East,Milwaukee Bucks,Miami Heat,1.0,8.0,Miami Heat,1.0
+2023,R1,East,Boston Celtics,Atlanta Hawks,2.0,7.0,Boston Celtics,4.0
+2023,R1,East,Philadelphia 76ers,Brooklyn Nets,3.0,6.0,Philadelphia 76ers,4.0
+2023,R1,East,Cleveland Cavaliers,New York Knicks,4.0,5.0,New York Knicks,1.0
+2023,R1,West,Denver Nuggets,Minnesota Timberwolves,1.0,8.0,Denver Nuggets,4.0
+2023,R1,West,Memphis Grizzlies,Los Angeles Lakers,2.0,7.0,Los Angeles Lakers,2.0
+2023,R1,West,Sacramento Kings,Golden State Warriors,3.0,6.0,Golden State Warriors,3.0
+2023,R1,West,Phoenix Suns,Los Angeles Clippers,4.0,5.0,Phoenix Suns,4.0
+2023,CSF,East,Boston Celtics,Philadelphia 76ers,2.0,3.0,Boston Celtics,4.0
+2023,CSF,East,New York Knicks,Miami Heat,5.0,8.0,Miami Heat,2.0
+2023,CSF,West,Denver Nuggets,Phoenix Suns,1.0,4.0,Denver Nuggets,4.0
+2023,CSF,West,Los Angeles Lakers,Golden State Warriors,7.0,6.0,Los Angeles Lakers,4.0
+2023,CF,East,Boston Celtics,Miami Heat,2.0,8.0,Miami Heat,3.0
+2023,CF,West,Denver Nuggets,Los Angeles Lakers,1.0,7.0,Denver Nuggets,4.0
+2023,Finals,NBA,Denver Nuggets,Miami Heat,1.0,8.0,Denver Nuggets,4.0
+2024,R1,East,Boston Celtics,Miami Heat,1.0,8.0,Boston Celtics,4.0
+2024,R1,East,New York Knicks,Philadelphia 76ers,2.0,7.0,New York Knicks,4.0
+2024,R1,East,Milwaukee Bucks,Indiana Pacers,3.0,6.0,Indiana Pacers,2.0
+2024,R1,East,Cleveland Cavaliers,Orlando Magic,4.0,5.0,Cleveland Cavaliers,4.0
+2024,R1,West,Oklahoma City Thunder,New Orleans Pelicans,1.0,8.0,Oklahoma City Thunder,4.0
+2024,R1,West,Denver Nuggets,Los Angeles Lakers,2.0,7.0,Denver Nuggets,4.0
+2024,R1,West,Minnesota Timberwolves,Phoenix Suns,3.0,6.0,Minnesota Timberwolves,4.0
+2024,R1,West,Los Angeles Clippers,Dallas Mavericks,4.0,5.0,Dallas Mavericks,2.0
+2024,CSF,East,Boston Celtics,Cleveland Cavaliers,1.0,4.0,Boston Celtics,4.0
+2024,CSF,East,New York Knicks,Indiana Pacers,2.0,6.0,Indiana Pacers,3.0
+2024,CSF,West,Oklahoma City Thunder,Dallas Mavericks,1.0,5.0,Dallas Mavericks,2.0
+2024,CSF,West,Denver Nuggets,Minnesota Timberwolves,2.0,3.0,Minnesota Timberwolves,3.0
+2024,CF,East,Boston Celtics,Indiana Pacers,1.0,6.0,Boston Celtics,4.0
+2024,CF,West,Minnesota Timberwolves,Dallas Mavericks,3.0,5.0,Dallas Mavericks,1.0
+2024,Finals,NBA,Boston Celtics,Dallas Mavericks,1.0,5.0,Boston Celtics,4.0
+2025,R1,East,Cleveland Cavaliers,Miami Heat,1.0,8.0,Cleveland Cavaliers,4.0
+2025,R1,East,Boston Celtics,Orlando Magic,2.0,7.0,Boston Celtics,4.0
+2025,R1,East,New York Knicks,Detroit Pistons,3.0,6.0,New York Knicks,4.0
+2025,R1,East,Indiana Pacers,Milwaukee Bucks,4.0,5.0,Indiana Pacers,4.0
+2025,R1,West,Oklahoma City Thunder,Memphis Grizzlies,1.0,8.0,Oklahoma City Thunder,4.0
+2025,R1,West,Houston Rockets,Golden State Warriors,2.0,7.0,Golden State Warriors,3.0
+2025,R1,West,Los Angeles Lakers,Minnesota Timberwolves,3.0,6.0,Minnesota Timberwolves,1.0
+2025,R1,West,Denver Nuggets,Los Angeles Clippers,4.0,5.0,Denver Nuggets,4.0
+2025,CSF,East,Cleveland Cavaliers,Indiana Pacers,1.0,4.0,Indiana Pacers,1.0
+2025,CSF,East,Boston Celtics,New York Knicks,2.0,3.0,New York Knicks,2.0
+2025,CSF,West,Oklahoma City Thunder,Denver Nuggets,1.0,4.0,Oklahoma City Thunder,4.0
+2025,CSF,West,Minnesota Timberwolves,Golden State Warriors,6.0,7.0,Minnesota Timberwolves,4.0
+2025,CF,East,New York Knicks,Indiana Pacers,3.0,4.0,Indiana Pacers,2.0
+2025,CF,West,Oklahoma City Thunder,Minnesota Timberwolves,1.0,6.0,Oklahoma City Thunder,4.0
+2025,Finals,NBA,Oklahoma City Thunder,Indiana Pacers,1.0,4.0,Oklahoma City Thunder,4.0
